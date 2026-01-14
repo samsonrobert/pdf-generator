@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  image-converter:
+    image: mypdf-generator:latest # Replace with your actual image name
+    ports:
+      - "8085:8085"
+    volumes:
+      # Format: "HostPath:ContainerPath"
+      - "C:/images/sample:/data/images"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
